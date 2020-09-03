@@ -37,15 +37,15 @@ GitHub地址： https://github.com/PanDownloadServer/Server/
 下载地址
 解压密码：123
 
-CDN地址1
+[CDN地址1](https://cdn.jsdelivr.net/gh/PanDownloadServer/Server/PanDownloadLBW3.4.zip)
 
-CDN地址2
+[CDN地址2](https://kurukurumi.tk/PanDownloadLBW3.4.zip)
 
-原始地址
+[原始地址](https://github.com/PanDownloadServer/Server/blob/master/PanDownloadLBW3.4.zip)
 
-node.dll下载地址1
+[node.dll下载地址1](https://cdn.jsdelivr.net/gh/PanDownloadServer/Server/node.dll)
 
-node.dll下载地址2
+[node.dll下载地址2](https://github.com/PanDownloadServer/Server/blob/master/node.dll)
 
 注意事项
 webkit核心，node.dll使用PCS通道下载，或者去github下载也行
